@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Humanoo 2026 look back</title>
+<meta name="theme-color" content="#FFBF0E">
+<!-- AMPLITUDE: frontend team pastes the Amplitude browser snippet here (see README "Tracking plan").
+     Nothing else in the page needs to change: track() picks up window.amplitude automatically. -->
+<style>
+/* Archivo 500/800/900 + Inter 400/600, self-hosted (latin + latin-ext) so no request goes to Google */
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/Archivo-500-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/Archivo-500-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/Archivo-800-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/Archivo-800-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/Archivo-900-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/Archivo-900-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Inter-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/Inter-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/Inter-600-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/Inter-600-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+/* Humanoo tokens (from eh-ios HumanooColors / Figma, via hackathon-sim tokens.css) */
+@font-face{font-family:"Open Sans";font-weight:400;src:url(fonts/OpenSans-Regular.ttf);font-display:swap}
+@font-face{font-family:"Open Sans";font-weight:700;src:url(fonts/OpenSans-Bold.ttf);font-display:swap}
+:root{
+  --font-zoya:"Open Sans",system-ui,sans-serif; /* the app sets Zoya's chat text in Open Sans */
+  --amber:#FFBF0E; --amber-press:#F0B71A;
+  --ink:#191614; --navy:#19316F; --cream:#F9F6F3; --page:#F8F7F6; --sand:#D6CBC1;
+  --red:#F45351; --purple:#9934C8; --green:#51D9AD; --orange:#EE720F;
+  --zoya-a:#4A2478; --zoya-b:#C2008C;
+  --font:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;   /* text: same as the shared reference HTML */
+  --display:Archivo,Impact,sans-serif;                            /* headlines, numbers, buttons: same as the reference */
+  --out:cubic-bezier(.23,1,.32,1);
+  --fg:var(--ink); --bg:var(--amber);
+}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{font:400 16px/1.45 var(--font);background:#0e0e0e;color:var(--fg);-webkit-font-smoothing:antialiased;overflow:hidden;
+  display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit}
+
+/* stage: full-bleed on phones, a phone-shaped frame on desktop */
+.stage{position:relative;width:100%;height:100dvh;overflow:hidden;background:var(--bg);color:var(--fg);transition:background-color .3s var(--out),color .3s var(--out)}
+@media (min-width:600px){.stage{width:min(430px,calc((100dvh - 48px)*9/16*1.04));height:min(900px,calc(100dvh - 48px));border-radius:32px;box-shadow:0 30px 80px rgba(0,0,0,.5)}}
+
+/* progress */
+.prog{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;gap:4px;padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 0}
+.prog i{flex:1;height:3px;border-radius:2px;background:color-mix(in srgb,var(--fg) 22%,transparent);position:relative;overflow:hidden}
+.prog b{position:absolute;inset:0;background:var(--fg);transform:scaleX(0);transform-origin:left}
+.prog i.done b{transform:none}
+.prog i.run b{animation:seg var(--d,7s) linear forwards}
+.paused .prog i.run b{animation-play-state:paused}
+@keyframes seg{to{transform:none}}
+.top{position:absolute;z-index:5;top:calc(env(safe-area-inset-top,0px) + 24px);left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+.brand{font:800 14px var(--display);letter-spacing:.02em;display:flex;align-items:center;gap:8px}
+.brand::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+.ctrls{display:flex;gap:2px;pointer-events:none}
+.pp{pointer-events:auto;width:44px;height:44px;margin:-8px 0;border:0;background:none;display:grid;place-items:center;cursor:pointer;border-radius:50%}
+.pp span{width:32px;height:32px;border-radius:50%;background:color-mix(in srgb,var(--fg) 12%,transparent);display:grid;place-items:center;transition:transform .16s var(--out)}
+.pp:active span{transform:scale(.94)}
+.pp span{width:36px;height:36px}
+.pp svg{width:13px;height:13px;fill:currentColor}
+#exit svg{fill:none}
+.pp:focus-visible{outline:3px solid currentColor;outline-offset:-2px}
+
+/* slides */
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:0;
+  padding:calc(env(safe-area-inset-top,0px) + 84px) 24px calc(env(safe-area-inset-bottom,0px) + 28px);
+  background:var(--sbg);color:var(--sfg);visibility:hidden;opacity:0;transform:translateY(10px);
+  transition:opacity .16s var(--out),transform .16s var(--out),visibility 0s .16s}
+.slide.active{visibility:visible;opacity:1;transform:none;transition:opacity .26s var(--out),transform .26s var(--out)}
+.slide>*{position:relative}
+.art{position:absolute!important;inset:0 0 auto 0;height:52%;pointer-events:none;overflow:hidden}
+svg.art{width:100%}
+.kick{font:600 13px/1 var(--font);letter-spacing:.09em;text-transform:uppercase;opacity:.75;margin-bottom:14px}
+h1,h2{margin:0;font-family:var(--display);font-weight:900;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(46px,14vw,64px);line-height:.95}
+h2{font-size:clamp(36px,10.5vw,48px);line-height:1}
+.big{font-family:var(--display);font-size:clamp(96px,32vw,140px);line-height:.85;letter-spacing:-.04em;font-weight:900;font-variant-numeric:tabular-nums}
+.lede{font-size:18px;line-height:1.4;margin:14px 0 0;max-width:30ch;opacity:.92;text-wrap:pretty}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1.5px solid currentColor;border-radius:999px;padding:7px 13px;font:600 14px var(--font)}
+.cta{margin-top:24px;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:56px;border:0;border-radius:18px;
+  padding:0 8px 0 22px;background:var(--cbg,var(--ink));color:var(--cfg,#fff);font:800 17px var(--display);cursor:pointer;text-align:left;
+  transition:transform .16s var(--out),background-color .16s ease}
+.cta i{width:40px;height:40px;border-radius:50%;background:color-mix(in srgb,var(--cfg,#fff) 16%,transparent);display:grid;place-items:center;flex:none;font-style:normal}
+.cta svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.cta:active{transform:scale(.97)}
+.cta:focus-visible{outline:3px solid var(--sfg);outline-offset:3px}
+@media (hover:hover) and (pointer:fine){.cta:hover{background:color-mix(in srgb,var(--cbg,var(--ink)) 88%,#fff)}}
+.hint{font-size:13px;opacity:.65;margin:14px 0 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.mini{border-radius:16px;padding:12px 14px;background:color-mix(in srgb,var(--sfg) 9%,transparent)}
+.mini b{display:block;font:900 28px/1 var(--display);letter-spacing:-.03em}
+.mini span{display:block;font-size:13px;opacity:.8;margin-top:5px}
+.bars{display:grid;gap:9px;margin-top:20px}
+.bar{display:grid;grid-template-columns:96px 1fr 28px;gap:10px;align-items:center;font:600 14px var(--font)}
+.bar div{height:10px;border-radius:5px;background:color-mix(in srgb,var(--sfg) 14%,transparent);overflow:hidden}
+.bar div u{display:block;height:100%;width:var(--w);border-radius:5px;background:var(--c);transform:scaleX(0);transform-origin:left;text-decoration:none}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.end{display:grid;gap:10px;margin-top:22px}
+.end .cta{margin:0;min-height:52px;--cbg:color-mix(in srgb,var(--ink) 92%,transparent)}
+.end .cta.ghost{--cbg:color-mix(in srgb,var(--ink) 10%,transparent);--cfg:var(--ink)}
+
+/* stagger-in for the active slide */
+@media (prefers-reduced-motion:no-preference){
+  .slide.active .st{animation:rise .5s calc(var(--i,0)*60ms + 80ms) var(--out) both}
+  .slide.active .art>*{animation:drift 6s ease-in-out infinite alternate}
+  .slide.active .bar div u{animation:grow .8s calc(var(--i,0)*80ms + .35s) var(--out) forwards}
+  .slide.active .wave i{animation:wave 1.1s calc(var(--i)*-70ms) ease-in-out infinite alternate}
+  .slide.active .pulse{animation:dash 2.2s .3s var(--out) both}
+  .slide.active .halo{animation:halo 3.2s ease-in-out infinite}
+  .slide.active .bub{animation:bub .6s calc(var(--i)*320ms + .4s) var(--out) both}
+}
+@media (prefers-reduced-motion:reduce){.bar div u{transform:none}.slide{transition:opacity .2s}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes drift{to{transform:translateY(-8px)}}
+@keyframes wave{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+@keyframes dash{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes halo{50%{transform:scale(1.06);opacity:.9}}
+@keyframes bub{from{opacity:0;transform:translateY(12px) scale(.95)}}
+
+/* art pieces */
+.orb{position:absolute;left:50%;top:46%;width:230px;height:230px;margin:-115px 0 0 -115px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#8a3fc4,var(--zoya-a) 45%,var(--zoya-b) 100%);box-shadow:0 0 90px rgba(194,0,140,.55)}
+.halo{position:absolute;left:50%;top:46%;width:330px;height:330px;margin:-165px 0 0 -165px;border-radius:50%;border:1.5px solid rgba(255,255,255,.18);opacity:.6}
+.orb img{position:absolute;inset:34px;width:calc(100% - 68px);filter:brightness(0) invert(1)}
+.bub{position:absolute;border-radius:18px 18px 18px 4px;padding:10px 14px;font:400 14px/1.35 var(--font-zoya);background:#fff;color:var(--ink);max-width:170px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.bub.me{border-radius:18px 18px 4px 18px;background:var(--amber)}
+.moon{position:absolute;right:26px;top:96px;width:120px;height:120px;border-radius:50%;box-shadow:inset -34px 10px 0 0 var(--cream);transform:rotate(-12deg)}
+.star{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--cream);opacity:.8}
+/* Humanoo design system: AIGradient01 for Zoya, peach card background */
+.zg{background:linear-gradient(135deg,#4b286d 0%,#4b286d 50%,#e7038a 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;padding-bottom:.06em}
+.zoya .chips span{border-color:transparent;background:linear-gradient(#faf0e8,#faf0e8) padding-box,linear-gradient(135deg,#4b286d,#e7038a) border-box}
+.zoya .halo{border-color:rgba(75,40,109,.2)}
+.zoya .orb{box-shadow:0 20px 70px rgba(231,3,138,.32)}
+.cta.zoya-cta,.zoya .cta{background:linear-gradient(135deg,#4b286d 0%,#4b286d 40%,#e7038a 100%)}
+@media (hover:hover) and (pointer:fine){.zoya .cta:hover{background:linear-gradient(135deg,#4b286d 0%,#4b286d 40%,#e7038a 100%);filter:brightness(1.1)}}
+.tiles{position:absolute;left:24px;right:24px;top:92px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tiles div{border-radius:22px;padding:16px;min-height:118px;display:flex;flex-direction:column;justify-content:space-between;font:800 17px/1.1 var(--display);letter-spacing:-.01em}
+.tiles div:nth-child(2){transform:translateY(14px)}.tiles div:nth-child(4){transform:translateY(14px)}
+.tiles svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qstack{position:absolute;left:50%;top:48%;width:200px;height:230px;margin:-115px 0 0 -100px}
+.qstack div{position:absolute;inset:0;border-radius:28px;display:grid;place-items:center;font:900 120px/1 var(--display);color:var(--ink);box-shadow:0 14px 34px rgba(0,0,0,.18)}
+.qstack div:nth-child(1){background:var(--green);transform:rotate(-9deg) translate(-26px,8px)}
+.qstack div:nth-child(2){background:var(--amber);transform:rotate(6deg) translate(24px,0)}
+.qstack div:nth-child(3){background:#fff;transform:rotate(-1deg)}
+.wave{position:absolute;left:24px;right:24px;top:30%;height:110px;display:flex;align-items:center;gap:5px}
+.wave i{flex:1;border-radius:4px;background:#fff;height:100%;transform-origin:center;opacity:.92}
+.confetti{position:absolute;inset:0;pointer-events:none}
+.confetti i{position:absolute;top:-14px;width:9px;height:13px;border-radius:2px;opacity:0}
+.active .confetti i{animation:fall var(--t) var(--dl) linear infinite}
+@keyframes fall{0%{opacity:1;transform:translateY(0) rotate(0)}100%{opacity:1;transform:translateY(105vh) rotate(var(--r))}}
+@media (prefers-reduced-motion:reduce){.confetti{display:none}}
+
+.toast{position:absolute;z-index:9;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);background:var(--ink);color:#fff;border-radius:16px;padding:14px 16px;font:600 14px/1.35 var(--font);
+  opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s var(--out),transform .2s var(--out)}
+.toast.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="stage" id="stage" aria-label="Humanoo 2026 look back">
+  <div class="prog" id="prog" aria-hidden="true"></div>
+  <div class="top"><span class="brand">humanoo</span>
+    <div class="ctrls">
+      <button class="pp" id="pp" aria-label="Pause"><span><svg viewBox="0 0 12 12" id="ppIcon"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg></span></button>
+      <button class="pp" id="exit" aria-label="Close and go back to Humanoo" data-cta="home" data-exit><span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 2l8 8M10 2l-8 8"/></svg></span></button>
+    </div>
+  </div>
+
+  <!-- 1 · Intro -->
+  <section class="slide" style="--sbg:var(--amber);--sfg:var(--ink)" data-theme="amber">
+    <svg class="art" viewBox="0 0 400 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle cx="320" cy="150" r="130" fill="#191614"/><circle cx="320" cy="150" r="70" fill="#FFBF0E"/>
+      <circle cx="70" cy="300" r="44" fill="#F45351"/><circle cx="150" cy="60" r="22" fill="#9934C8"/>
+      <circle cx="40" cy="120" r="14" fill="#51D9AD"/><circle cx="230" cy="320" r="18" fill="#EE720F"/>
+    </svg>
+    <div class="kick st" style="--i:0">Humanoo · 2026</div>
+    <h1 class="st" style="--i:1">2026<br>look back.</h1>
+    <p class="lede st" style="--i:2">What was new in Humanoo this year, and where to try each thing.</p>
+    <p class="hint st" style="--i:3">Tap to continue · hold to pause</p>
+  </section>
+
+  <!-- 2 · Zoya -->
+  <section class="slide zoya" style="--sbg:linear-gradient(180deg,#ffeee1 0%,#faf0e8 100%);--sfg:var(--ink)" data-theme="amber" data-event="zoya">
+    <div class="art" aria-hidden="true">
+      <div class="halo"></div><div class="orb"><img src="assets/zoya.png" alt=""></div>
+      <div class="bub me" style="--i:0;right:22px;top:92px">Can you plan a dinner for tonight?</div>
+      <div class="bub" style="--i:1;left:22px;top:250px">Sure. Here are two recipes that fit your diet.</div>
+    </div>
+    <div class="kick st" style="--i:0">New · Zoya</div>
+    <h2 class="st zg" style="--i:1">Meet Zoya.</h2>
+    <p class="lede st" style="--i:2">Your AI wellbeing companion. Talk to her, set a goal, get a recipe that fits your diet.</p>
+    <div class="chips st" style="--i:3"><span>Voice messages</span><span>Personal goals</span><span>Recipes</span></div>
+    <button class="cta st" style="--i:4;--cfg:#fff" data-cta="zoya">Chat with Zoya<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+  </section>
+
+  <!-- 3 · Company tab -->
+  <section class="slide" style="--sbg:#fff;--sfg:var(--ink)" data-theme="amber" data-event="company">
+    <div class="art" aria-hidden="true">
+      <div class="tiles">
+        <div style="--i:0;background:var(--amber);color:var(--ink)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Events</div>
+        <div style="--i:1;background:var(--navy);color:var(--cream)"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Coaching</div>
+        <div style="--i:2;background:var(--green);color:var(--ink)"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Support (EAP)</div>
+        <div style="--i:3;background:var(--ink);color:#fff"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM9 9h6M9 13h6"/></svg>News</div>
+      </div>
+    </div>
+    <div class="kick st" style="--i:0">New · Company tab</div>
+    <h2 class="st" style="--i:1">Your company, in one place.</h2>
+    <p class="lede st" style="--i:2">Events, coaching, support (EAP) and news from your organisation, all inside Humanoo.</p>
+    <button class="cta st" style="--i:3;--cbg:var(--amber);--cfg:var(--ink)" data-cta="company">Open Company tab<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+  </section>
+
+  <!-- 4 · Sleep -->
+  <section class="slide" style="--sbg:var(--navy);--sfg:var(--cream)" data-theme="dark" data-event="health">
+    <div class="art" aria-hidden="true">
+      <div class="moon"></div>
+      <span class="star" style="left:60px;top:120px"></span><span class="star" style="left:150px;top:80px"></span><span class="star" style="left:240px;top:200px"></span><span class="star" style="left:90px;top:230px"></span>
+      <svg viewBox="0 0 400 120" style="position:absolute;left:0;right:0;bottom:6%;width:100%" fill="none" stroke="#FFBF0E" stroke-width="4">
+        <path class="pulse" pathLength="1" stroke-dasharray="1" d="M0 70h90l16-46 26 90 22-64 14 20h232" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="kick st" style="--i:0">New · Health data</div>
+    <h2 class="st" style="--i:1">Sleep and resting heart rate.</h2>
+    <p class="lede st" style="--i:2">Connect Apple Health or Health Connect and keep an eye on both, right in Humanoo.</p>
+    <button class="cta st" style="--i:3;--cbg:var(--amber);--cfg:var(--ink)" data-cta="health">Connect health data<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+  </section>
+
+  <!-- 4 · Daily Quiz -->
+  <section class="slide" style="--sbg:var(--cream);--sfg:var(--ink)" data-theme="amber" data-event="quiz">
+    <div class="art" aria-hidden="true"><div class="qstack"><div></div><div></div><div>?</div></div></div>
+    <div class="kick st" style="--i:0">New · Daily Quiz</div>
+    <h2 class="st" style="--i:1">One question a day.</h2>
+    <p class="lede st" style="--i:2">A quick quiz that teaches you something about your health.</p>
+    <div class="split st" style="--i:3"><div class="mini"><b>92</b><span>quizzes in 2026</span></div><div class="mini"><b>276</b><span>questions to learn from</span></div></div>
+    <button class="cta st" style="--i:4" data-cta="quiz">Play today’s quiz<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+  </section>
+
+  <!-- 5 · Challenges -->
+  <section class="slide" style="--sbg:var(--orange);--sfg:var(--ink)" data-theme="amber" data-event="challenges">
+    <svg class="art ring" viewBox="0 0 300 300" aria-hidden="true" style="inset:96px -70px auto auto;width:290px;height:290px">
+      <circle cx="150" cy="150" r="120" fill="none" stroke="#191614" stroke-opacity=".14" stroke-width="30"/>
+      <circle cx="150" cy="150" r="120" fill="none" stroke="#191614" stroke-width="30" stroke-linecap="round" stroke-dasharray="520 754" transform="rotate(-90 150 150)"/>
+      <circle cx="150" cy="150" r="76" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="22"/>
+      <circle cx="150" cy="150" r="76" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-dasharray="300 478" transform="rotate(-90 150 150)"/>
+    </svg>
+    <div class="kick st" style="--i:0">Challenges</div>
+    <div class="big st" style="--i:1" data-count="36">36</div>
+    <h2 class="st" style="--i:2;font-size:clamp(28px,8vw,36px);margin-top:12px">challenges this year, three every month.</h2>
+    <div class="bars st" style="--i:3">
+      <div class="bar" style="--c:var(--ink);--w:100%;--i:0"><span>Step</span><div><u></u></div><em>12</em></div>
+      <div class="bar" style="--c:var(--ink);--w:92%;--i:1"><span>Knowledge</span><div><u></u></div><em>11</em></div>
+      <div class="bar" style="--c:var(--ink);--w:58%;--i:2"><span>Mindfulness</span><div><u></u></div><em>7</em></div>
+      <div class="bar" style="--c:var(--ink);--w:50%;--i:3"><span>Training</span><div><u></u></div><em>6</em></div>
+    </div>
+    <button class="cta st" style="--i:4" data-cta="challenges">Join a challenge<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+  </section>
+
+  <!-- 6 · Podcast -->
+  <section class="slide" style="--sbg:var(--purple);--sfg:#fff" data-theme="dark" data-event="podcast">
+    <div class="art" aria-hidden="true"><div class="wave" id="wave"></div></div>
+    <div class="kick st" style="--i:0">New · The Humanoo Podcast</div>
+    <h2 class="st" style="--i:1">A new episode every month.</h2>
+    <p class="lede st" style="--i:2">Since July. Each episode links to sessions on the same topic, so you can go from listening to doing.</p>
+    <button class="cta st" style="--i:3;--cbg:#fff;--cfg:#3a0f50" data-cta="podcast">Listen now<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+  </section>
+
+  <!-- 7 · Programs -->
+  <section class="slide" style="--sbg:var(--green);--sfg:var(--ink)" data-theme="amber" data-event="programs">
+    <div class="kick st" style="--i:0">New · Programs</div>
+    <div class="big st" style="--i:1" data-count="12">12</div>
+    <h2 class="st" style="--i:2;font-size:clamp(28px,8vw,36px);margin-top:12px">new programs from our Wellbeing Science team.</h2>
+    <div class="chips st" style="--i:3"><span>Emotional resilience</span><span>From motivation to action</span><span>Journaling for mental clarity</span><span>Metabolic health</span></div>
+    <button class="cta st" style="--i:4" data-cta="programs">Browse programs<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+  </section>
+
+  <!-- 8 · Outro -->
+  <section class="slide" style="--sbg:var(--amber);--sfg:var(--ink)" data-theme="amber" data-event="outro">
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+    <div class="kick st" style="--i:0">2027</div>
+    <h1 class="st" style="--i:1">Start the year with one.</h1>
+    <p class="lede st" style="--i:2">Pick the one that fits you and try it this week.</p>
+    <div class="end st" style="--i:3">
+      <button class="cta" data-cta="zoya">Chat with Zoya<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+      <button class="cta" data-cta="quiz">Play today’s quiz<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+      <button class="cta ghost" data-cta="home">Back to Humanoo<i><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script>
+/* ============ CONFIG: the only things to change when wiring the real app ============
+   How a CTA reaches the app: the in-app WebView (eh-ios WebViewController.handleSpecialLink) cancels any
+   navigation to `hum-monthly-teaser://...`, turns the query string into a Link JSON and runs the normal
+   deeplink handler. So  hum-monthly-teaser://wrap?type=internal&goTo=<value>[&id=<id>]  behaves like an
+   internal deeplink from a push notification. <value> must be a Link.InternalDestination (Model/Message.swift).
+
+   status 'ready'    = goTo exists in the app today.
+   status 'missing'  = no destination in the app yet. The CTA uses `fallback` until `goTo` is set
+                       (set `goTo` and change status to 'ready' once the app team has shipped it).
+   Full table + what each target should do: README.md, section "CTA destinations". */
+const WRAP = { id: 'b2c-2026-look-back', version: '1.0.0' };
+const DEEPLINK_BASE = 'hum-monthly-teaser://wrap';
+const dl = (goTo, extra) => `${DEEPLINK_BASE}?${new URLSearchParams({ type: 'internal', goTo, ...extra })}`;
+
+const CTA = {
+  zoya:       { label: 'Chat with Zoya',      status: 'missing', goTo: null,                  fallback: 'home' },       // wanted: open the Zoya chat
+  company:    { label: 'Company tab',         status: 'missing', goTo: null,                  fallback: 'home' },       // wanted: Home > Your company sub-tab
+  health:     { label: 'Connect health data', status: 'ready',   goTo: 'connectTracker' },                              // tracker connect flow
+  quiz:       { label: "Today's Daily Quiz",  status: 'missing', goTo: null,                  fallback: 'home' },       // wanted: today's Daily Quiz
+  challenges: { label: 'Challenges',          status: 'ready',   goTo: 'challenges' },                                  // Challenges tab
+  podcast:    { label: 'Humanoo Podcast',     status: 'missing', goTo: null,                  fallback: 'home' },       // wanted: latest podcast episode
+  programs:   { label: 'Programs',            status: 'ready',   goTo: 'programCarouselList' },                         // Discover > programs list
+  home:       { label: 'Back to Humanoo',     status: 'ready',   goTo: 'home' },                                        // Home > For you
+};
+/* Resolved link + status for a CTA key. A missing destination falls back to Home so the tap never dead-ends. */
+function resolve(key) {
+  const c = CTA[key];
+  const ready = c.status === 'ready' && !!c.goTo;
+  const goTo = ready ? c.goTo : CTA[c.fallback].goTo;
+  return { url: dl(goTo, c.id ? { id: c.id } : {}), goTo, ready };
+}
+
+/* ============ TRACKING ============
+   The page needs its own Amplitude snippet (the app cannot see what happens inside the page).
+   Paste the snippet from the frontend team ABOVE this script (see the marker in <head>); track() uses
+   window.amplitude when it exists and is a safe no-op when it does not.
+   Events and properties are documented in README.md, section "Tracking plan". */
+const DEBUG = /[?&]debug=1/.test(location.search);       // ?debug=1 -> event log panel, CTAs show the link instead of leaving
+const FORCE_NAV = /[?&]nav=1/.test(location.search);     // ?debug=1&nav=1 -> panel AND real navigation (test inside the app)
+function track(name, props) {
+  const p = Object.assign({ wrap_id: WRAP.id, wrap_version: WRAP.version }, props);
+  try { if (window.amplitude && amplitude.track) amplitude.track(name, p); } catch (e) {}
+  try { console.debug('[wrap]', name, p); } catch (e) {}
+  if (DEBUG) logEvent(name, p);
+}
+function logEvent(name, p) {
+  let box = document.getElementById('dbg');
+  if (!box) {
+    box = document.createElement('div'); box.id = 'dbg';
+    box.style.cssText = 'position:fixed;right:8px;bottom:8px;z-index:99;width:min(360px,calc(100vw - 16px));max-height:42vh;overflow:auto;background:#191614ee;color:#e8e2da;font:11px/1.45 ui-monospace,Menlo,monospace;padding:8px 10px;border-radius:10px';
+    box.innerHTML = '<b style="color:#FFBF0E">debug · events sent (Amplitude loaded: ' + !!(window.amplitude && amplitude.track) + ')</b>';
+    document.body.appendChild(box);
+  }
+  const row = document.createElement('div');
+  row.style.cssText = 'margin-top:5px;padding-top:5px;border-top:1px solid #ffffff22;word-break:break-all';
+  const { wrap_id, wrap_version, ...rest } = p;
+  row.innerHTML = '<b>' + name + '</b> ' + JSON.stringify(rest);
+  box.appendChild(row); box.scrollTop = box.scrollHeight;
+}
+
+const stage = document.getElementById('stage');
+const slides = [...stage.querySelectorAll('.slide')];
+const prog = document.getElementById('prog');
+const toast = document.getElementById('toast');
+const motion = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+prog.innerHTML = slides.map(() => '<i><b></b></i>').join('');
+const segs = [...prog.children];
+let idx = -1, paused = false, userPaused = false, held = false, holdT = 0, suppress = false, toastT = 0;
+const seen = new Set(); let maxIdx = 0, completed = false, exited = false;
+const nameOf = s => s.dataset.event || 'intro';
+
+/* art generated in JS */
+document.getElementById('wave').innerHTML = Array.from({length: 28}, (_, i) =>
+  `<i style="--i:${i};height:${20 + Math.round(80 * Math.abs(Math.sin(i * 0.7) * Math.cos(i * 0.31)))}%"></i>`).join('');
+const pal = ['#191614', '#fff', '#F45351', '#9934C8', '#51D9AD', '#EE720F'];
+document.getElementById('confetti').innerHTML = Array.from({length: 34}, (_, i) =>
+  `<i style="left:${(Math.random() * 100).toFixed(1)}%;background:${pal[i % pal.length]};--t:${(3.5 + Math.random() * 3).toFixed(2)}s;--dl:${(Math.random() * 3).toFixed(2)}s;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join('');
+
+const dur = s => Math.min(8000, 4200 + s.innerText.length * 14);
+function startSeg(i) {
+  const last = slides.length - 1;
+  segs.forEach((s, j) => { s.classList.remove('run'); s.classList.toggle('done', j < i || (j === i && (!motion || i === last))); });
+  if (motion && i < last) { const s = segs[i]; s.style.setProperty('--d', dur(slides[i]) + 'ms'); void s.firstChild.offsetWidth; s.classList.add('run'); }
+}
+function countUp(slide) {
+  slide.querySelectorAll('[data-count]').forEach(el => {
+    const target = +el.dataset.count; if (!motion) { el.textContent = target; return; }
+    const t0 = performance.now() + 200, D = 900;
+    const step = t => { const p = Math.min(1, Math.max(0, (t - t0) / D)), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * e);
+      if (p < 1 && slide.classList.contains('active')) requestAnimationFrame(step); else el.textContent = target; };
+    el.textContent = 0; requestAnimationFrame(step);
+  });
+}
+function show(i) {
+  i = Math.max(0, Math.min(slides.length - 1, i));
+  if (i === idx) return;
+  idx = i;
+  slides.forEach((s, j) => s.classList.toggle('active', j === i));
+  const s = slides[i];
+  stage.style.setProperty('--bg', getComputedStyle(s).getPropertyValue('--sbg'));
+  stage.style.setProperty('--fg', getComputedStyle(s).getPropertyValue('--sfg'));
+  startSeg(i); countUp(s);
+  track('Wrap Slide Viewed', { slide_number: i + 1, slide_name: nameOf(s), total_slides: slides.length, is_revisit: seen.has(i) });
+  seen.add(i); maxIdx = Math.max(maxIdx, i);
+  if (i === slides.length - 1 && !completed) { completed = true; track('Wrap Completed', { total_slides: slides.length }); }
+}
+segs.forEach((s, j) => s.firstChild.addEventListener('animationend', () => { if (j === idx && s.classList.contains('run')) show(idx + 1); }));
+
+function setPaused(p) { stage.classList.toggle('paused', p); }
+const pp = document.getElementById('pp'), ppIcon = document.getElementById('ppIcon');
+pp.hidden = !motion;
+pp.addEventListener('click', () => {
+  userPaused = !userPaused; setPaused(userPaused);
+  ppIcon.innerHTML = userPaused ? '<path d="M2 1l9 5-9 5z"/>' : '<path d="M2 1h3v10H2zM7 1h3v10H7z"/>';
+  pp.setAttribute('aria-label', userPaused ? 'Play' : 'Pause');
+});
+
+/* tap zones, hold to pause */
+stage.addEventListener('pointerdown', e => {
+  if (e.target.closest('button')) return;
+  held = false; holdT = setTimeout(() => { held = true; setPaused(true); }, 250);
+});
+const release = () => { clearTimeout(holdT); if (held) { held = false; suppress = true; setPaused(userPaused); setTimeout(() => suppress = false, 60); } };
+['pointerup', 'pointercancel', 'pointerleave'].forEach(t => stage.addEventListener(t, release));
+stage.addEventListener('click', e => {
+  if (e.target.closest('button')) return;
+  if (suppress) { suppress = false; return; }
+  const r = stage.getBoundingClientRect();
+  show(e.clientX - r.left < r.width * 0.3 ? idx - 1 : idx + 1);
+});
+addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') show(idx + 1);
+  if (e.key === 'ArrowLeft') show(idx - 1);
+  if (e.key === ' ' && !e.target.closest('button')) { e.preventDefault(); pp.click(); }
+});
+document.addEventListener('visibilitychange', () => setPaused(document.hidden || userPaused));
+
+/* CTAs */
+/* One Wrap Exited per visit: close button, a CTA tap, or the user leaving (native back / app backgrounded). */
+function exitWrap(reason) {
+  if (exited) return; exited = true;
+  track('Wrap Exited', { reason, slide_number: idx + 1, slide_name: nameOf(slides[idx]), furthest_slide: maxIdx + 1, total_slides: slides.length });
+}
+addEventListener('pagehide', () => exitWrap('left_page'));
+document.addEventListener('visibilitychange', () => { if (document.hidden) exitWrap('left_page'); });
+
+stage.querySelectorAll('[data-cta]').forEach(b => b.addEventListener('click', () => {
+  const key = b.dataset.cta, c = CTA[key], r = resolve(key);
+  if (b.hasAttribute('data-exit')) exitWrap('close_button');
+  else {
+    track('Wrap CTA Clicked', { cta: key, cta_label: c.label, slide_number: idx + 1, slide_name: nameOf(slides[idx]), go_to: r.goTo, destination_ready: r.ready });
+    exitWrap('cta');
+  }
+  if (DEBUG && !FORCE_NAV) {
+    toast.textContent = `${r.ready ? 'Opens' : 'FALLBACK (not in app yet)'}: ${r.url}`;
+    toast.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => toast.classList.remove('on'), 4000);
+    exited = false;   // nothing was left, allow the next tap to count
+    return;
+  }
+  location.href = r.url;
+}));
+
+track('Wrap Opened', { total_slides: slides.length });
+show(0);
+</script>
+</body>
+</html>
